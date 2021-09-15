@@ -20,7 +20,7 @@ A horizontal stretch which can be traversed by flying or hoovering. Could be dep
 
 ### Swing
 
-A horizontal stretch which can be traversed with a piece of equipment _only_ of there are supporting blocks for the mechanic; hookshot, grappling hook.
+A horizontal stretch which can be traversed with a piece of equipment _only_ if there are supporting blocks for the mechanic; hookshot, grappling hook.
 
 ### Climb
 
@@ -28,11 +28,11 @@ A vertical stretch which can be climbed with equipment
 
 ### Swim
 
-A horisontal stretch of water which can be traversed with swimming gear; flipping, suit etc.
+A horizontal stretch of water which can be traversed with swimming gear; flipping, suit etc.
 
 ### Sink.
 
-A vertical stretch through water which can only be traversed with a pice of equipment; flipper, scale, suit.
+A vertical stretch through water which can only be traversed with a piece of equipment; flipper, scale, suit.
 
 ### Spell/magic
 

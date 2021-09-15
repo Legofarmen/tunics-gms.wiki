@@ -45,3 +45,7 @@ An NPC which can only be passed by offering a gift, phsyical as in meat in zelda
 ### Shrink
 
 A passage too small to pass without changing the size of the actor.
+
+### Sight
+
+An obstacle that cannot be seen or activated without the required piece of equipment.

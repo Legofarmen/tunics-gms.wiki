@@ -40,7 +40,7 @@ A switch which can only be affected by a certain learned spell or specific piece
 
 ### Gift
 
-An NPC which can only be passed by offering a gift, phsyical as in meat in zelda 1 or as a quest reward.
+From an NPC, which can only be passed by offering a gift, physical as in the meat in Zelda 1 or as a quest reward.
 
 ### Shrink
 

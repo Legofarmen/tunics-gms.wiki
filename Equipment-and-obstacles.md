@@ -12,7 +12,7 @@ A wall or rock which can be destroyed to allow passage
 
 ### Burn
 
-An obstacle which can be removed by fire, magic etc.
+An obstacle which can be removed by fire, magic etc. Could also be torches needing to be lit.
 
 ### Fly
 

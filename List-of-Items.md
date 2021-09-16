@@ -5,7 +5,7 @@ For an item to be added it has to strictly solve one or more obstacles.
 This footer will serve as a canvas for ideas and possible inclusions.
 To include and item on the list, please follow the following format:
 
-1. Name: **"ExampleItem"**
+1. Name: **"ItemName"**
 2. ObstacleType : **"ObstacleName"**
 3. DamageType: **int**         
 

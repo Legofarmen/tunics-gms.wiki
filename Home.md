@@ -147,11 +147,11 @@ This is the template for the build plan:
   * One HideTreasures vertex (This represents marking of a subset of the
     previously placed treasures as hidden behind a puzzle.)
   * One Compass vertex
-  * `num-keys` LockedDoor actions (Each representing the placing of a single
+  * `num-keys` LockedDoor vertices (Each representing the placing of a single
      locked door
-  * `num-keys` SmalleKey actions
-  * `num-fairies` Fairy actions (This represents the placing of `num-
-  * `num-cul-de-sacs` CulDeSac actions
+  * `num-keys` SmalleKey vertices
+  * `num-fairies` Fairy vertices (This represents the placing of `num-
+  * `num-cul-de-sacs` CulDeSac vertices
   * For each element in the treasures list:
     * One BigChest vertex (Represents the big chest for this item.)
     * One Obstacles vertex (Represents the placing of obstacles for this item.)
@@ -165,10 +165,10 @@ This is the template for the build plan:
     (This ensures that no very weak walls are placed behind weak walls.)
   * The Treasure("map") vertex depends on the Obstacle(VeryWeakWall) vertex.
     (This ensures that the map is never placed behind a bomb-door.)
-* All LockedDoor actions depend on each other in a chain.
+* All LockedDoor vertices depend on each other in a chain.
 * The first LockedDoor vertex in the chain depends on the Treasure("bigkey")
   vertex. TODO: say something about this.
-* All SmallKey actions depend on each other in a chain.
+* All SmallKey vertices depend on each other in a chain.
 * The first SmallKey vertex in the chain depends on the last LockedDoor vertex.
   (This ensures that you can never deadlock yourself by having the last small
   key together with the big key behind the last locked door. In fact all small

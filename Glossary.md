@@ -12,7 +12,7 @@
 | Item | Items which can be used to overcome an obstacle which in turn needs to be overcome to complete the quest; hookshot, bomb bag , flippers etc. |
 | Support items | Items which may help the player and make the gameplay easier, but are not required to complete the quest; upgraded armor and weapons, heart containers. |
 | Puzzle | A puzzle is a hindrance to progression and needs to be solved to continue towards a specific goal. |
-| Item puzzle | An obstacle is a puzzle which requires one or one of several item to solve. The reward can be access through an area or a treasure. |
+| Item puzzle | An item puzzle is a puzzle which requires one or one of several item to solve. The reward can be access through an area or a treasure. |
 
 
 

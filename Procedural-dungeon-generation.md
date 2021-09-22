@@ -22,10 +22,8 @@ set of dungeons.
 The inputs of this phase are entirely implementation specific.
 
 The output of this phase is a [directed acyclic graph] called a build plan.
-The datatype of the vertices is implementatino specific and opaque to this
+The datatype of the vertices is implementation specific and opaque to this
 phase.
-The purpose of the vertices is to describe the steps to take when constructing
-a feature plan.
 
 The vertices represent the steps to be taken when constructing a feature plan.
 The arcs represent the ordering constarints on the steps.
@@ -44,8 +42,8 @@ This phase takes two inputs:
 The output of this phase is a sequence of steps called a build sequence.
 The datatype of the steps is implementation specific and opaque to this phase.
 
-The "traversal-selector" function takes a list and returns an index to one of
-the elements in the list.
+The "traversal-selector" function takes a list of vertex indices and returns one
+of those indices.
 
 The build sequence is constructed by creating a [topological sorting] of the
 build plan.

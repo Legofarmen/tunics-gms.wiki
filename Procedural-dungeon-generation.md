@@ -65,7 +65,6 @@ The datatype of the elements is a tagged union of the following variants:
 * PrependGrouped("feature")
 * PrependEach("feature")
 * PrependOne("feature")
-* Join
 
 The datatype of a "feature" is implementation specific and opaque to this phase.
 
@@ -85,6 +84,12 @@ There are two kinds of nodes in the tree:
 2. For each command in the build sequence:
    * New(feature):
      1. Add a new feature node child to the root.
+     2. If the root node has at least two children:
+        1. Let "join-selector" choose two of the root children.
+        2. If children are chosen.
+           1. Remove the two children from the root node.
+           2. Create a new branch node with the two removed nodes as children.
+           3. Add the new branch node as a child to the root.
    * PrependGrouped(feature):
      1. Prepend the root node with a new feature node.
    * PrependEach(feature):
@@ -93,13 +98,6 @@ There are two kinds of nodes in the tree:
      1. If the root has no children: Add a new branch node child to the root.
      2. Let "prepend-selector" choose a child of the root and prepend it with a
         new feature node.
-   * Join:
-     1. If the root node has at least two children:
-        1. Let "join-selector" choose two of the root children.
-        2. If children are chosen.
-           1. Remove the two children from the root node.
-           2. Create a new branch node with the two removed nodes as children.
-           3. Add the new branch node as a child to the root.
 
 ### 2.4. Floor plan
 
